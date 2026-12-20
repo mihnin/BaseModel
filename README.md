@@ -2,15 +2,27 @@
 
 # BaseModel | Forecasting for finance and operations
 
-**How much cash will the business need next month?** A finance team can start with the value tied up in stock and receivables, deduct supplier credit, and check how well it could have forecast that number a month in advance.
+**How much cash will be tied up in inventory and receivables at month-end?** I built BaseModel to forecast working capital, EBITDA and other business metrics. This case study presents a management scenario 15 days before close and a separate one-month backtest on synthetic data.
 
 [![BaseModel. Net working capital in millions of rubles, January to December 2025. Actuals, ensemble forecasts and the previous month. Open the English demo.](assets/cover-en.png)](https://github.com/mihnin/BaseModel/releases/download/demo-v1/BaseModel-EN.mp4)
 
 I built BaseModel to compare forecasts with the decisions they support. An analyst can follow a figure from an Excel workbook to its model weights, compare it with actuals and record an adjustment before sending the plan for review.
 
-**Public case study by [Aleksei Mikhnin](https://www.linkedin.com/in/aleksei-mikhnin-49143825/).** All observations were generated for this demonstration. The application source and business data remain private.
+**Public case study by [Aleksei Mikhnin](https://www.linkedin.com/in/aleksei-mikhnin-49143825/).** The monthly backtest uses synthetic data. The application source and business data remain private.
 
-[Results](#results)　·　[Where it fits](#where-it-fits)　·　[Architecture](#architecture)　·　[Interface gallery](GALLERY.md)
+[15 days before close](#15-days-before-close)　·　[Results](#results)　·　[Where it fits](#where-it-fits)　·　[Architecture](#architecture)　·　[Interface gallery](GALLERY.md)
+
+## 15 days before close
+
+**What can still change this month?** I propose forecasting net working capital (NWC) and EBITDA at month-end with 15 days to act. The target is to come **within ±5% of actuals for each metric**. Testing that target requires a separate evaluation from the monthly backtest below.
+
+[![BaseModel. A hypothetical working capital increase and EBITDA shortfall, with actions for treasury, operations and internal audit before close.](assets/impact-en.png)](assets/impact-en.pdf)
+
+**Over 1,200 development hours saved**, by my estimate. Reusing the platform gave me a common process for loading data, training models, testing forecasts and reporting results. Each additional metric still needs its own business rules and validation.
+
+**Over $300 million in potential business value** is my estimate of the opportunity across management initiatives. The time period is unspecified. Realized savings have yet to be substantiated in this public case. I assess cash released from working capital, financing costs and changes in EBITDA separately.
+
+[Decisions and how to measure their impact](IMPACT.md)　·　[Download the slide](assets/impact-en.pdf)
 
 ## Results
 
